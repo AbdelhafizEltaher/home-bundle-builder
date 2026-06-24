@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="54" fill="#4f2ad1"/>
+  <circle cx="60" cy="60" r="44" fill="#fff"/>
+  <text x="60" y="52" text-anchor="middle" fill="#4f2ad1" font-family="Arial,sans-serif" font-size="11" font-weight="700">100%</text>
+  <text x="60" y="68" text-anchor="middle" fill="#4f2ad1" font-family="Arial,sans-serif" font-size="8" font-weight="600">Wyze satisfaction</text>
+  <text x="60" y="78" text-anchor="middle" fill="#4f2ad1" font-family="Arial,sans-serif" font-size="8" font-weight="600">guarantee</text>
+</svg>

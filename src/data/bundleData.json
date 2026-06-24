@@ -1,0 +1,218 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "stepNumber": 1,
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "nextLabel": "Choose your plan",
+      "products": [
+        "wyze-cam-v4",
+        "wyze-cam-pan-v3",
+        "wyze-video-doorbell-v3",
+        "wyze-cam-og",
+        "wyze-battery-cam-pro"
+      ]
+    },
+    {
+      "id": "plan",
+      "stepNumber": 2,
+      "title": "Choose your plan",
+      "icon": "shield",
+      "nextLabel": "Choose your sensors",
+      "products": ["cam-unlimited"]
+    },
+    {
+      "id": "sensors",
+      "stepNumber": 3,
+      "title": "Choose your sensors",
+      "icon": "sensor",
+      "nextLabel": "Add extra protection",
+      "products": [
+        "wyze-sense-motion",
+        "wyze-sense-entry",
+        "wyze-sense-climate",
+        "wyze-sense-leak",
+        "wyze-sense-hub"
+      ]
+    },
+    {
+      "id": "protection",
+      "stepNumber": 4,
+      "title": "Add extra protection",
+      "icon": "grid",
+      "nextLabel": "Review your system",
+      "products": ["wyze-microsd-256"]
+    }
+  ],
+  "products": [
+    {
+      "id": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "Our most popular smart camera with 2.5K QHD video and color night vision.",
+      "category": "cameras",
+      "image": "/products/product-1.png",
+      "learnMoreUrl": "#",
+      "badge": "Save 22%",
+      "price": 27.98,
+      "compareAtPrice": 35.98,
+      "defaultVariantId": "white",
+      "variants": [
+        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 1 },
+        { "id": "grey", "label": "Grey", "swatchColor": "#b8b8b8", "initialQty": 0 },
+        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+      ]
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "Pan and tilt smart camera with 1080p HD and motion tracking.",
+      "category": "cameras",
+      "image": "/products/product-2.png",
+      "learnMoreUrl": "#",
+      "badge": "Save 17%",
+      "price": 23.99,
+      "compareAtPrice": 28.99,
+      "defaultVariantId": "white",
+      "variants": [
+        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 2 },
+        { "id": "grey", "label": "Grey", "swatchColor": "#b8b8b8", "initialQty": 0 },
+        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+      ]
+    },
+    {
+      "id": "wyze-video-doorbell-v3",
+      "name": "Wyze Video Doorbell v3",
+      "description": "Head-to-toe HD video doorbell with two-way audio and chime.",
+      "category": "cameras",
+      "image": "/products/product-3.png",
+      "learnMoreUrl": "#",
+      "badge": "Save 17%",
+      "price": 44.98,
+      "compareAtPrice": 54.98
+    },
+    {
+      "id": "wyze-cam-og",
+      "name": "Wyze Cam OG",
+      "description": "Compact indoor/outdoor camera with built-in spotlight.",
+      "category": "cameras",
+      "image": "/products/product-4.png",
+      "learnMoreUrl": "#",
+      "badge": "Save 25%",
+      "price": 19.98,
+      "compareAtPrice": 26.98,
+      "defaultVariantId": "white",
+      "variants": [
+        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 0 },
+        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+      ]
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Wire-free 2K camera with radar-powered motion detection.",
+      "category": "cameras",
+      "image": "/products/product-5.png",
+      "learnMoreUrl": "#",
+      "badge": "Save 27%",
+      "price": 89.98,
+      "compareAtPrice": 123.98,
+      "defaultVariantId": "white",
+      "variants": [
+        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 0 },
+        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+      ]
+    },
+    {
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "description": "Unlimited cloud storage and smart detections for all your Wyze cams.",
+      "category": "plan",
+      "image": "/products/cam-unlimited.svg",
+      "learnMoreUrl": "#",
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "isMonthly": true,
+      "maxQty": 1,
+      "initialQty": 1
+    },
+    {
+      "id": "wyze-sense-motion",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Detect motion in hallways, rooms, and more.",
+      "category": "sensors",
+      "image": "/products/wyze-sense-motion.svg",
+      "learnMoreUrl": "#",
+      "price": 29.99,
+      "compareAtPrice": 29.99,
+      "maxQty": 10,
+      "initialQty": 2
+    },
+    {
+      "id": "wyze-sense-entry",
+      "name": "Wyze Sense Entry Sensor",
+      "description": "Know when doors and windows open or close.",
+      "category": "sensors",
+      "image": "/products/wyze-sense-entry.svg",
+      "learnMoreUrl": "#",
+      "price": 19.99,
+      "compareAtPrice": 19.99
+    },
+    {
+      "id": "wyze-sense-climate",
+      "name": "Wyze Sense Climate Sensor",
+      "description": "Monitor temperature and humidity in any room.",
+      "category": "sensors",
+      "image": "/products/wyze-sense-climate.svg",
+      "learnMoreUrl": "#",
+      "price": 24.99,
+      "compareAtPrice": 24.99
+    },
+    {
+      "id": "wyze-sense-leak",
+      "name": "Wyze Sense Leak Sensor",
+      "description": "Get alerts at the first sign of water leaks.",
+      "category": "sensors",
+      "image": "/products/wyze-sense-leak.svg",
+      "learnMoreUrl": "#",
+      "price": 19.99,
+      "compareAtPrice": 19.99
+    },
+    {
+      "id": "wyze-sense-hub",
+      "name": "Wyze Sense Hub",
+      "description": "Required hub to connect and control all Wyze Sense sensors.",
+      "category": "sensors",
+      "image": "/products/wyze-sense-hub.svg",
+      "learnMoreUrl": "#",
+      "price": 0,
+      "compareAtPrice": 29.92,
+      "isFree": true,
+      "required": true,
+      "maxQty": 1,
+      "initialQty": 1
+    },
+    {
+      "id": "wyze-microsd-256",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Local storage for continuous recording on compatible Wyze cams.",
+      "category": "accessories",
+      "image": "/products/wyze-microsd-256.svg",
+      "learnMoreUrl": "#",
+      "price": 20.98,
+      "compareAtPrice": 20.98,
+      "maxQty": 10,
+      "initialQty": 2
+    }
+  ],
+  "shipping": {
+    "id": "fast-shipping",
+    "name": "Fast Shipping",
+    "price": 0,
+    "compareAtPrice": 5.99,
+    "icon": "truck"
+  },
+  "financingMonthly": 19.19,
+  "guaranteeText": "100% Wyze satisfaction guarantee",
+  "returnsText": "30-day hassle-free returns. If you're not satisfied, return your system for a full refund."
+}

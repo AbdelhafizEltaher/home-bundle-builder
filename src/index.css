@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brand-purple: #4f2ad1;
+  --color-brand-purple-hover: #5b32e6;
+  --color-brand-purple-light: #ede9ff;
+  --color-brand-blue: #3b3bbf;
+  --color-panel-blue: #e8edfb;
+  --color-panel-blue-light: #f0f4ff;
+  --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --shadow-card: 0 1px 2px rgba(17, 24, 39, 0.06);
+  --shadow-panel: 0 8px 24px rgba(79, 42, 209, 0.08);
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply m-0 bg-gray-50 font-sans text-base leading-normal text-gray-900 antialiased;
+  }
+
+  #root {
+    @apply w-full;
+  }
+
+  img {
+    @apply block max-w-full;
+  }
+
+  button,
+  a {
+    font: inherit;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+
+  button:disabled {
+    @apply cursor-not-allowed opacity-45;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    @apply m-0;
+  }
+}
