@@ -1,7 +1,7 @@
-import type { Product } from '../types'
-import { formatCurrency, formatPrice } from '../utils/pricing'
-import { QuantityStepper } from './QuantityStepper'
-import { VariantSelector } from './VariantSelector'
+import type { Product } from '@interfaces/types'
+import { formatCurrency, formatPrice } from '@utils/pricing'
+import { QuantityStepper } from '@components/QuantityStepper'
+import { VariantSelector } from '@components/VariantSelector'
 
 interface ProductCardProps {
   product: Product
@@ -30,7 +30,7 @@ export function ProductCard({
 
   return (
     <article
-      className={`relative flex flex-col rounded-[10px] border-2 bg-white shadow-card transition-colors ${
+      className={`relative flex flex-col rounded-[10px] border-2 bg-white shadow-card transition-[border-color,box-shadow,transform] duration-300 ease-in-out ${
         isSelected ? 'border-brand-purple' : 'border-gray-200'
       }`}
     >
@@ -40,12 +40,12 @@ export function ProductCard({
         </span>
       ) : null}
 
-      <div className="flex min-h-full gap-4 p-4 max-[820px]:flex-col max-[820px]:items-center max-[820px]:text-center min-[821px]:max-[1100px]:flex-col min-[821px]:max-[1100px]:items-center min-[821px]:max-[1100px]:text-center">
+      <div className="flex min-h-full flex-col items-center gap-4 p-4 text-center transition-all duration-300 ease-in-out min-[520px]:flex-row min-[520px]:items-start min-[520px]:text-left">
         <div className="flex w-[88px] shrink-0 items-center justify-center">
           <img src={product.image} alt="" className="size-[72px] object-contain" />
         </div>
 
-        <div className="flex min-w-0 flex-1 flex-col gap-2 max-[820px]:items-center min-[821px]:max-[1100px]:items-center">
+        <div className="flex min-w-0 flex-1 flex-col items-center gap-2 transition-all duration-300 ease-in-out min-[520px]:items-start">
           <h3 className="text-[0.9375rem] leading-snug font-bold">{product.name}</h3>
           <p className="text-[0.8125rem] leading-snug text-gray-600">{product.description}</p>
           <a
@@ -63,7 +63,7 @@ export function ProductCard({
             />
           ) : null}
 
-          <div className="mt-auto flex w-full items-center justify-between gap-3 pt-1 max-[820px]:flex-col min-[821px]:max-[1100px]:flex-col">
+          <div className="mt-auto flex w-full flex-col items-center justify-between gap-3 pt-1 transition-all duration-300 ease-in-out min-[520px]:flex-row">
             <QuantityStepper
               value={quantity}
               onChange={onQuantityChange}
@@ -72,7 +72,7 @@ export function ProductCard({
               ariaLabel={product.name}
             />
 
-            <div className="flex flex-col items-end gap-0.5 max-[820px]:items-center min-[821px]:max-[1100px]:items-center">
+            <div className="flex flex-col items-center gap-0.5 min-[520px]:items-end">
               {displayCompareAt && displayCompareAt > displayPrice ? (
                 <span className="text-[0.8125rem] whitespace-nowrap text-red-500 line-through">
                   {formatCurrency(displayCompareAt)}

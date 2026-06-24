@@ -1,4 +1,4 @@
-import type { ProductVariant } from '../types'
+import type { ProductVariant } from '@interfaces/types'
 
 interface VariantSelectorProps {
   variants: ProductVariant[]

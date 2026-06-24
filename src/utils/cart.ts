@@ -5,7 +5,7 @@ import type {
   CartTotals,
   Product,
   QuantityMap,
-} from '../types'
+} from '@interfaces/types'
 
 export function cartKey(productId: string, variantId?: string): string {
   return variantId ? `${productId}:${variantId}` : productId

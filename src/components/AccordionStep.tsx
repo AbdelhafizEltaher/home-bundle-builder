@@ -1,13 +1,13 @@
-import type { ActiveVariantMap, BuilderStep, Product, QuantityMap } from '../types'
-import bundleData from '../data/bundleData'
+import type { ActiveVariantMap, BuilderStep, Product, QuantityMap } from '@interfaces/types'
+import bundleData from '@data/bundleData'
 import {
   cartKey,
   countSelectedProductsInStep,
   getCardQuantity,
   getCardStepperQuantity,
-} from '../utils/cart'
+} from '@utils/cart'
 import { ProductCard } from './ProductCard'
-import { ChevronDownIcon, ChevronUpIcon, StepIcon } from './icons'
+import { ChevronDownIcon, ChevronUpIcon, StepIcon } from '@utils/icons'
 
 interface AccordionStepProps {
   step: BuilderStep
@@ -55,7 +55,7 @@ export function AccordionStep({
             STEP {step.stepNumber} OF 4
           </span>
           <div className="flex items-center gap-3">
-            <StepIcon name={step.icon} className="size-6 shrink-0 text-brand-purple" />
+            <StepIcon name={step.icon} className="size-6 shrink-0 text-[#6F7882]" />
             <h2 className="text-lg font-bold text-gray-900">{step.title}</h2>
           </div>
         </div>
@@ -76,7 +76,7 @@ export function AccordionStep({
 
       {isOpen ? (
         <div className="bg-panel-blue-light px-4 py-6 min-[821px]:px-6">
-          <div className="grid grid-cols-1 gap-4 min-[821px]:max-[1100px]:grid-cols-3 min-[1101px]:grid-cols-2">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,220px),1fr))] gap-2 transition-[grid-template-columns,gap] duration-300 ease-in-out">
             {products.map((product) => {
               const activeVariantId =
                 activeVariants[product.id] ??

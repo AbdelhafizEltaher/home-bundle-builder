@@ -1,4 +1,4 @@
-import type { PersistedConfiguration } from '../types'
+import type { PersistedConfiguration } from '../interfaces/types'
 
 const STORAGE_KEY = 'wyze-bundle-builder-config'
 

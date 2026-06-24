@@ -1,13 +1,13 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-brand-purple: #4f2ad1;
+  --color-brand-purple: #4E2FD2;
   --color-brand-purple-hover: #5b32e6;
   --color-brand-purple-light: #ede9ff;
   --color-brand-blue: #3b3bbf;
   --color-panel-blue: #e8edfb;
-  --color-panel-blue-light: #f0f4ff;
-  --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-panel-blue-light: #EDF4FF;
+  --font-sans: 'Gilroy', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --shadow-card: 0 1px 2px rgba(17, 24, 39, 0.06);
   --shadow-panel: 0 8px 24px rgba(79, 42, 209, 0.08);
 }

@@ -58,9 +58,24 @@
       "compareAtPrice": 35.98,
       "defaultVariantId": "white",
       "variants": [
-        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 1 },
-        { "id": "grey", "label": "Grey", "swatchColor": "#b8b8b8", "initialQty": 0 },
-        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#f5f5f5",
+          "initialQty": 1
+        },
+        {
+          "id": "grey",
+          "label": "Grey",
+          "swatchColor": "#b8b8b8",
+          "initialQty": 0
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#2d2d2d",
+          "initialQty": 0
+        }
       ]
     },
     {
@@ -75,9 +90,24 @@
       "compareAtPrice": 28.99,
       "defaultVariantId": "white",
       "variants": [
-        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 2 },
-        { "id": "grey", "label": "Grey", "swatchColor": "#b8b8b8", "initialQty": 0 },
-        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#f5f5f5",
+          "initialQty": 2
+        },
+        {
+          "id": "grey",
+          "label": "Grey",
+          "swatchColor": "#b8b8b8",
+          "initialQty": 0
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#2d2d2d",
+          "initialQty": 0
+        }
       ]
     },
     {
@@ -103,8 +133,18 @@
       "compareAtPrice": 26.98,
       "defaultVariantId": "white",
       "variants": [
-        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 0 },
-        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#f5f5f5",
+          "initialQty": 0
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#2d2d2d",
+          "initialQty": 0
+        }
       ]
     },
     {
@@ -119,8 +159,18 @@
       "compareAtPrice": 123.98,
       "defaultVariantId": "white",
       "variants": [
-        { "id": "white", "label": "White", "swatchColor": "#f5f5f5", "initialQty": 0 },
-        { "id": "black", "label": "Black", "swatchColor": "#2d2d2d", "initialQty": 0 }
+        {
+          "id": "white",
+          "label": "White",
+          "swatchColor": "#f5f5f5",
+          "initialQty": 0
+        },
+        {
+          "id": "black",
+          "label": "Black",
+          "swatchColor": "#2d2d2d",
+          "initialQty": 0
+        }
       ]
     },
     {
@@ -212,7 +262,16 @@
     "compareAtPrice": 5.99,
     "icon": "truck"
   },
+  "plan": {
+    "id": "plan",
+    "name": "Plan",
+    "firstName": "Cam",
+    "lastName": "Unlimited",
+    "price": 9.99,
+    "compareAtPrice": 12.99,
+    "icon": "shield",
+    "isFree": false
+  },
   "financingMonthly": 19.19,
-  "guaranteeText": "100% Wyze satisfaction guarantee",
   "returnsText": "30-day hassle-free returns. If you're not satisfied, return your system for a full refund."
 }
